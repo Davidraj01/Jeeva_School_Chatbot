@@ -1,0 +1,12 @@
+{
+  "school_name": "Jeeva Matric Hr. Sec. School",
+  "location": "Arakkonam",
+  "motto": "Learn • Grow • Excel",
+  "admissions_phone": [
+    "7200005950",
+    "7200005951"
+  ],
+  "website": "https://jeevaschool-frontend.vercel.app/",
+  "about": "A school focused on academic excellence, character building and holistic development.",
+  "note": "Confirm admission details, fees, dates, transport and office hours directly with the school."
+}
