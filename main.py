@@ -23,7 +23,8 @@ def home(): return FileResponse(BASE/"static"/"widget.html")
 def health(): return {"status":"ok"}
 @app.post("/api/chat")
 def chat(req:Request):
- key=os.getenv("GROQ_API_KEY","")
+ key=os.getenv("GROQ_API_KEY","").strip().strip("\"'")
+ if key.startswith("GROQ_API_KEY="): key=key.split("=",1)[1].strip()
  if not key or key=="your_groq_api_key_here": raise HTTPException(503,"Add your GROQ_API_KEY to .env")
  try:
   facts=json.loads((BASE/"data"/"school_knowledge.json").read_text(encoding="utf-8"))
