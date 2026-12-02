@@ -1,4 +1,4 @@
-import os,json
+import os,json,logging
 from pathlib import Path
 from dotenv import load_dotenv
 from fastapi import FastAPI,HTTPException
@@ -33,4 +33,6 @@ def chat(req:Request):
   r=client.chat.completions.create(model=os.getenv("GROQ_MODEL","llama-3.3-70b-versatile"),messages=msgs,max_tokens=700,temperature=.65)
   return {"reply":r.choices[0].message.content or "How else can I help?"}
  except HTTPException: raise
- except Exception: raise HTTPException(502,"AI service error. Check API key, model name and connection.")
+ except Exception as e:
+  logging.exception("Groq call failed")
+  raise HTTPException(502,"AI service error: "+type(e).__name__+" - "+str(e)[:200])
