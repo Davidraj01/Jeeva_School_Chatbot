@@ -1,7 +1,64 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jeeva Buddy AI</title><link rel="stylesheet" href="/static/widget.css"></head><body><div class="widget" id="widget">
-<button class="launcher" id="launcher" aria-label="Open Jeeva Buddy"><i class="ring r1"></i><i class="ring r2"></i><span class="crest"><img src="/static/assets/jeeva-logo.png" onerror="this.remove()" alt=""><b>✦</b></span><small>JEEVA AI <em>●</em></small></button>
-<section class="panel" id="panel"><header><div class="logo"><img src="/static/assets/jeeva-logo.png" onerror="this.remove()" alt=""><b>✦</b></div><div><strong>JEEVA <span>BUDDY</span></strong><small>AI SCHOOL AGENT · <i>ONLINE</i></small></div><button id="close">×</button></header>
-<div class="status"><span>✦</span><div><b>Your school, intelligently connected</b><small>Ask. Explore. Take your next step.</small></div><label>AGENT READY</label></div>
-<main id="messages"><article class="bot"><b class="tag">JEEVA BUDDY · WELCOME</b>Hello! I'm Jeeva Buddy, your intelligent school companion. I can help you explore admissions, school life, achievements and school information.</article>
-<div class="actions" id="actions"><button data-q="Tell me about admissions at Jeeva School.">🎓<b>Admissions<small>Explore joining us</small></b>↗</button><button data-q="Tell me about school life at Jeeva School.">✦<b>School Life<small>Discover our school</small></b>↗</button><button data-q="Tell me about Jeeva School achievements.">🏆<b>Achievements<small>School highlights</small></b>↗</button><button data-q="Show me frequently asked questions about Jeeva School.">⌘<b>Quick FAQs<small>Useful answers</small></b>↗</button></div></main>
-<form id="form"><small>✧ MESSAGE YOUR SCHOOL AGENT <span>ENTER ↵</span></small><div class="input"><textarea id="input" rows="1" placeholder="Ask Jeeva Buddy anything..." maxlength="4000"></textarea><button>➤</button></div></form><footer>✦ POWERED BY <b>JEEVA BUDDY AI</b></footer></section></div><script src="/static/widget.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jeeva Buddy AI</title>
+  <link rel="stylesheet" href="/static/widget.css">
+</head>
+<body>
+  <div class="widget" id="widget">
+    <button class="launcher" id="launcher" aria-label="Open Jeeva Buddy">
+      <i class="ring r1"></i>
+      <i class="ring r2"></i>
+      <span class="crest">
+        <img src="/static/assets/jeeva-logo.png" onload="var b=this.nextElementSibling;if(b)b.style.display='none'" onerror="this.remove()" alt="Jeeva School Logo">
+        <b>✦</b>
+      </span>
+      <small>JEEVA AI <em>●</em></small>
+    </button>
+    <section class="panel" id="panel" aria-hidden="true">
+      <header>
+        <div class="logo">
+          <img src="/static/assets/jeeva-logo.png" onload="var b=this.nextElementSibling;if(b)b.style.display='none'" onerror="this.remove()" alt="Jeeva School Logo">
+          <b>✦</b>
+        </div>
+        <div>
+          <strong>JEEVA <span>BUDDY</span></strong>
+          <small>AI SCHOOL AGENT · <i>ONLINE</i></small>
+        </div>
+        <button id="close" type="button" aria-label="Close Jeeva Buddy">×</button>
+      </header>
+      <div class="status">
+        <span>✦</span>
+        <div>
+          <b>Your school, intelligently connected</b>
+          <small>Ask. Explore. Take your next step.</small>
+        </div>
+        <label>AGENT READY</label>
+      </div>
+      <main id="messages">
+        <article class="bot">
+          <b class="tag">JEEVA BUDDY · WELCOME</b>
+          Hello! I'm Jeeva Buddy, your intelligent school companion. I can help you explore admissions, school life, achievements and school information.
+        </article>
+        <div class="actions" id="actions">
+          <button type="button" data-q="Tell me about admissions at Jeeva School.">🎓<b>Admissions<small>Explore joining us</small></b>↗</button>
+          <button type="button" data-q="Tell me about school life at Jeeva School.">✦<b>School Life<small>Discover our school</small></b>↗</button>
+          <button type="button" data-q="Tell me about Jeeva School achievements.">🏆<b>Achievements<small>School highlights</small></b>↗</button>
+          <button type="button" data-q="Show me frequently asked questions about Jeeva School.">⌘<b>Quick FAQs<small>Useful answers</small></b>↗</button>
+        </div>
+      </main>
+      <form id="form">
+        <small>✧ MESSAGE YOUR SCHOOL AGENT <span>ENTER ↵</span></small>
+        <div class="input">
+          <textarea id="input" rows="1" placeholder="Ask Jeeva Buddy anything..." maxlength="4000"></textarea>
+          <button type="submit" aria-label="Send message">➤</button>
+        </div>
+      </form>
+      <footer>✦ POWERED BY <b>JEEVA BUDDY AI</b></footer>
+    </section>
+  </div>
+  <script src="/static/widget.js"></script>
+</body>
+</html>
