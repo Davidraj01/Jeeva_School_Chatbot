@@ -9,9 +9,9 @@ Complete FastAPI + HTML/CSS/JS chatbot widget, Groq API backend and website embe
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python -m uvicorn main:app --reload
+python -m uvicorn main:app --reload --port 8002
 ```
-4. Open http://127.0.0.1:8000 ; API docs http://127.0.0.1:8000/docs
+4. Open http://127.0.0.1:8002 ; API docs http://127.0.0.1:8002/docs
 5. Update verified school facts in `data/school_knowledge.json`.
 6. After deploying to HTTPS, add this to the school website, replacing YOUR-HOST:
 ```html

@@ -51,9 +51,12 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ messages: history })
       });
-      const data = await r.json();
+      let data = {};
+      try {
+        data = await r.json();
+      } catch (_) {}
+      if (!r.ok) throw Error(data.detail || 'Request failed (' + r.status + ')');
       wait.remove();
-      if (!r.ok) throw Error(data.detail || 'Request failed');
       add(data.reply, 'answer');
       history.push({ role: 'assistant', content: data.reply });
     } catch (e) {
